@@ -1,192 +1,136 @@
-# SpendWise AI
+# 💰 SpendWise AI
 
-An AI-powered personal expense management application built using the MERN stack and TypeScript.
+### Your Personal Finance Assistant, Powered by AI
 
-## 1. Project Overview
+**SpendWise AI** is an intelligent personal finance management application built with the MERN stack and TypeScript. It aims to go beyond traditional expense tracking by combining financial management with AI-powered insights and natural-language interactions.
 
-**SpendWise AI** is a personal finance management application designed to help users track expenses, manage income, understand spending habits, and gain financial insights using AI.
+Track your expenses, understand your spending habits, manage budgets, and eventually interact with your finances using natural language.
 
-The long-term goal is to build more than a traditional expense tracker: an intelligent financial assistant that can understand natural-language instructions, categorize transactions, analyze spending patterns, and provide useful insights.
+---
 
-### Project objectives
+## ✨ Project Vision
+
+Managing money shouldn't be complicated.
+
+SpendWise AI aims to provide a smarter way to manage personal finances through an intuitive interface and an intelligent AI assistant.
+
+The long-term vision is to build an application that can:
 
 - Track daily expenses and income.
-- Organize transactions into categories.
-- Manage budgets.
-- View spending analytics and reports.
-- Secure user authentication.
-- Use AI for natural-language expense entry.
-- Generate intelligent spending insights.
-- Explore receipt extraction and financial forecasting.
+- Automatically categorize transactions.
+- Monitor budgets and spending limits.
+- Analyze financial habits and spending patterns.
+- Understand natural-language expense instructions.
+- Generate personalized financial insights.
+- Extract transaction details from receipts.
+- Help users make better financial decisions.
 
-## 2. Technology Stack
+## 🚀 Features
 
-### Frontend
-- React
-- TypeScript
-- Vite
-- HTML and CSS
+### Currently Implemented
 
-### Backend
-- Node.js
-- Express.js
-- TypeScript
-- ES Modules
+- [x] React + TypeScript frontend setup.
+- [x] Expense creation, editing, and deletion on the frontend.
+- [x] Controlled form inputs and validation.
+- [x] Expense total calculation.
+- [x] Express + TypeScript backend.
+- [x] Modular backend architecture.
+- [x] MongoDB database integration using Mongoose.
+- [x] Expense schema and model.
+- [x] Create expense API.
+- [x] Retrieve all expenses API.
+- [x] Request validation middleware.
+- [x] Centralized error-handling middleware.
+- [x] Mongoose validation and CastError handling.
+- [x] MongoDB duplicate-key error handling.
 
-### Database (planned)
-- MongoDB
-- Mongoose
+### Planned Features
 
-### AI capabilities (planned)
-- LLM integration
-- Function/tool calling
-- Natural-language expense processing
-- AI-powered spending insights
+- [ ] Update and delete expense APIs.
+- [ ] Connect React frontend to backend APIs.
+- [ ] User authentication and authorization.
+- [ ] Income management.
+- [ ] Budget management.
+- [ ] Monthly and yearly financial reports.
+- [ ] Interactive spending analytics.
+- [ ] AI-powered expense categorization.
+- [ ] Natural-language expense entry.
+- [ ] Receipt scanning and data extraction.
+- [ ] AI-powered financial insights.
+- [ ] Spending forecasts.
 
-## 3. Repository Structure
+---
 
-Current project structure:
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Backend | Node.js, Express.js, TypeScript |
+| Database | MongoDB |
+| ODM | Mongoose |
+| Development | npm, tsx |
+| AI (Planned) | LLMs, Function Calling, AI Agents |
+| Version Control | Git, GitHub |
+
+---
+
+## 📁 Project Structure
+
+The application follows a modular architecture to maintain separation of concerns and make future development easier.
 
 ```text
 spendwise-ai/
 │
-├── client/
-│   └── React + TypeScript application
-│
-├── server/
+├── client/                       # React frontend
 │   ├── src/
-│   │   └── index.ts
+│   └── ...
+│
+├── server/                       # Node.js backend
+│   ├── src/
+│   │   ├── config/               # Database configuration
+│   │   ├── controllers/          # Request handlers
+│   │   ├── middleware/           # Custom Express middleware
+│   │   ├── models/               # Mongoose models
+│   │   ├── routes/               # API routes
+│   │   ├── services/             # Business logic
+│   │   ├── types/                # TypeScript interfaces
+│   │   └── index.ts              # Application entry point
 │   │
 │   ├── package.json
 │   ├── package-lock.json
 │   └── tsconfig.json
 │
-├── docs/
+├── docs/                         # Project documentation
 │
 ├── .gitignore
 └── README.md
 ```
 
-The backend will gradually grow into a modular architecture with routes, controllers, services, middleware, models, and configuration.
+---
 
-## 4. Development Environment
+## ⚙️ Getting Started
 
-Current environment:
+Follow these instructions to run the project locally.
 
-| Tool | Version |
-|---|---|
-| Node.js | v24.16.0 |
-| npm | 12.2.3 |
-| TypeScript | Installed |
-| Express | Installed |
-| tsx | Installed |
+### Prerequisites
 
-The project is maintained in a GitHub repository:
+Make sure you have the following installed:
 
-https://github.com/akhilthomas-git/spendwise-ai
+- Node.js
+- npm
+- Git
+- MongoDB (local installation or Docker)
 
-## 5. Current Development Progress
+### 1. Clone the repository
 
-### Frontend
+```bash
+git clone https://github.com/akhilthomas-git/spendwise-ai.git
 
-The following foundations have already been implemented:
-
-- React + TypeScript project initialized using Vite.
-- Basic project structure created.
-- Reusable Header component.
-- React functional components and props.
-- State management using `useState`.
-- Controlled form inputs.
-- Form submission and validation.
-- Expense creation.
-- Expense editing.
-- Expense deletion.
-- Unique expense IDs using `crypto.randomUUID()`.
-- Expense total calculation using `reduce()`.
-- Array operations using `map()` and `filter()`.
-
-A basic in-memory expense tracker is working.
-
-### Backend
-
-The following tasks have been completed:
-
-- Node.js backend initialized.
-- `package.json` created.
-- ES Modules enabled using `"type": "module"`.
-- Express installed.
-- TypeScript and development dependencies installed.
-- `tsconfig.json` generated and configured.
-- `src` directory created.
-- `src/index.ts` created.
-- First Express application created.
-- First GET endpoint implemented.
-- Development script configured.
-- Backend successfully started and tested in the browser.
-
-### Current backend configuration
-
-`package.json` uses:
-
-```json
-{
-  "type": "module",
-  "scripts": {
-    "dev": "tsx watch src/index.ts"
-  }
-}
+cd spendwise-ai
 ```
 
-Installed packages:
-
-**Dependencies**
-- express
-
-**Development dependencies**
-- typescript
-- @types/node
-- @types/express
-- tsx
-
-### TypeScript configuration
-
-Important compiler options:
-
-```json
-{
-  "module": "nodenext",
-  "target": "esnext",
-  "types": ["node"],
-  "strict": true,
-  "verbatimModuleSyntax": true,
-  "isolatedModules": true,
-  "skipLibCheck": true,
-  "rootDir": "./src",
-  "outDir": "./dist"
-}
-```
-
-Other generated compiler options are retained.
-
-### Current `server/src/index.ts`
-
-```typescript
-import express from "express";
-
-const app = express();
-
-app.get("/", (req, res) => {
-  res.send("Welcome to SpendWise AI API!");
-});
-
-const PORT = 5000;
-
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
-```
-
-### How to run the backend
+### 2. Set up the backend
 
 Navigate to the server directory:
 
@@ -194,172 +138,630 @@ Navigate to the server directory:
 cd server
 ```
 
-Start the development server:
+Install dependencies:
+
+```bash
+npm install
+```
+
+### 3. Configure MongoDB
+
+Make sure your MongoDB instance is running.
+
+The current local development configuration uses:
+
+```text
+mongodb://127.0.0.1:27017/spendwise
+```
+
+Update the connection configuration if your MongoDB instance uses a different connection string.
+
+### 4. Start the backend
 
 ```bash
 npm run dev
 ```
 
-Backend URL:
+The backend will run at:
 
 ```text
-http://localhost:5000/
+http://localhost:5000
 ```
 
-Expected response:
+### 5. Start the frontend
+
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Vite will display the local frontend URL in your terminal.
+
+---
+
+## 🔌 API Documentation
+
+**Base URL**
 
 ```text
-Welcome to SpendWise AI API!
+http://localhost:5000/api/v1
 ```
 
-**Status:** The first Express GET endpoint has been successfully tested in the browser.
+### Expense APIs
 
-## 6. Current Learning Stage
+| Method | Endpoint | Description | Status |
+|---|---|---|---|
+| GET | `/expenses` | Retrieve all expenses | Implemented |
+| POST | `/expenses` | Create an expense | Implemented |
+| PUT | `/expenses/:id` | Update an expense | Planned |
+| DELETE | `/expenses/:id` | Delete an expense | Planned |
 
-The current focus is learning backend development using Node.js, Express, and TypeScript.
+### Create Expense
 
-### Concepts already covered
+**POST** `/api/v1/expenses`
 
-- Node.js and npm.
-- CommonJS versus ES Modules.
-- Express application initialization.
-- HTTP server and port.
-- GET and POST HTTP methods.
-- Express routes.
-- Request (`req`) and response (`res`) objects.
-- TypeScript configuration.
-- `rootDir` and `outDir`.
-- Middleware fundamentals.
-- Middleware parameters: `req`, `res`, and `next`.
-- Purpose of `next()` in the Express request lifecycle.
+Request body:
 
-### Current topic
+```json
+{
+  "title": "Lunch",
+  "amount": 250,
+  "category": "Food",
+  "date": "2026-12-14"
+}
+```
 
-**Express Middleware**
+Successful response:
 
-Middleware has been explained conceptually, including:
+```json
+{
+  "success": true,
+  "message": "Expense added successfully",
+  "data": {
+    "id": "your-expense-id",
+    "title": "Lunch",
+    "amount": 250,
+    "category": "Food",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T08:23:42.370Z",
+    "updatedAt": "2026-12-14T08:23:42.370Z"
+  }
+}
+```
 
-- What middleware is.
-- How middleware fits into the request lifecycle.
-- How `app.use()` works.
-- The purpose of `next()`.
-- Why `express.json()` is required to parse JSON request bodies.
+### Retrieve Expenses
 
-A practical request-logging middleware exercise was suggested but has not yet been confirmed as completed.
+**GET** `/api/v1/expenses`
 
-## 7. Next Development Steps
+Returns all saved expenses from MongoDB.
 
-Continue from the current stage. Do not skip ahead.
+---
 
-### Immediate next steps
+## 🏗️ Backend Architecture
 
-1. Complete the request-logging middleware exercise.
-2. Understand middleware execution order.
-3. Implement `express.json()`.
-4. Understand `req.body`.
-5. Create a POST endpoint.
-6. Test GET and POST endpoints using an API testing tool.
-7. Understand Express error handling.
-8. Organize backend code into separate files.
+The backend follows a layered architecture to separate responsibilities.
 
-### Backend development roadmap
+```text
+                 Client
+                   |
+                   v
+                 Routes
+                   |
+                   v
+              Middleware
+                   |
+                   v
+               Controller
+                   |
+                   v
+                Service
+                   |
+                   v
+                 Model
+                   |
+                   v
+                MongoDB
+```
 
-**Phase 1 — Express fundamentals**
-- Middleware.
-- Routing.
-- Request and response handling.
-- HTTP methods.
-- Status codes.
-- Error handling.
+### Responsibilities
 
-**Phase 2 — Backend architecture**
-- Routes.
-- Controllers.
-- Services.
-- Middleware.
-- Configuration.
-- Types and interfaces.
+| Layer | Responsibility |
+|---|---|
+| Routes | Define API endpoints |
+| Middleware | Request validation, logging, error handling |
+| Controllers | Handle HTTP requests and responses |
+| Services | Contain application business logic |
+| Models | Define database schemas |
+| Types | Maintain TypeScript interfaces |
+| Config | Manage database and application configuration |
 
-**Phase 3 — Database**
-- MongoDB setup.
-- Mongoose.
-- Database connection.
-- Expense schema and model.
-- CRUD operations.
+### Error Handling
 
-**Phase 4 — Frontend and backend integration**
-- Connect React to Express APIs.
-- Fetch expenses.
-- Create expenses.
-- Update expenses.
-- Delete expenses.
-- Handle loading and errors.
+A centralized Express error handler handles:
 
-**Phase 5 — Authentication**
-- User registration.
-- Login.
-- Password hashing.
-- JWT authentication.
-- Protected routes.
+- Mongoose validation errors.
+- Mongoose CastErrors.
+- MongoDB duplicate-key errors.
+- Unexpected application errors.
 
-**Phase 6 — Finance features**
-- Categories.
-- Income tracking.
-- Budgets.
-- Monthly reports.
-- Analytics and visualizations.
+The goal is to maintain consistent API error responses without exposing internal database details.
 
-**Phase 7 — AI integration**
-- Natural-language expense entry.
-- AI transaction categorization.
-- Controlled function/tool calling.
-- Spending insights.
-- Receipt extraction.
-- Financial forecasting.
+---
 
-AI features should be introduced only after the regular application and backend functionality are established.
+## 🗺️ Development Roadmap
 
-## 8. Important Development Principles
+The project is being developed incrementally, with each feature implemented and tested before moving to the next stage.
 
-The application should be developed incrementally.
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Frontend foundations | Completed |
+| 2 | Express and TypeScript fundamentals | Completed |
+| 3 | MongoDB and Mongoose integration | Completed |
+| 4 | Expense CRUD APIs | In Progress |
+| 5 | Frontend and backend integration | Upcoming |
+| 6 | Authentication and authorization | Upcoming |
+| 7 | Income and budget management | Upcoming |
+| 8 | Analytics and financial reports | Upcoming |
+| 9 | AI integration | Upcoming |
+| 10 | Testing, optimization and deployment | Upcoming |
 
-Build one feature end-to-end, understand it, test it, and then move forward.
+---
 
-Avoid implementing too many features simultaneously.
+## 🤖 AI Integration — Future Direction
 
-The long-term objective is to understand how a real-world full-stack application is designed and implemented, not simply to produce working code.
+AI is a central part of the long-term vision for SpendWise AI.
 
-## 9. Instructions for Continuing in a New ChatGPT Conversation
+Planned capabilities include:
 
-Please continue helping me develop SpendWise AI using the information in this README.
+**Natural-Language Expense Entry**
 
-**Important: Follow my learning style.**
+Users should eventually be able to say:
 
-I am building this project to learn full-stack development deeply.
+> "I spent 350 rupees on dinner yesterday."
 
-Please follow these rules:
+The AI should understand the instruction, extract the transaction details, and invoke the appropriate expense-creation functionality after validating the information.
 
-1. Teach me one step at a time.
-2. Do not provide huge code dumps.
-3. Explain the purpose of a concept before asking me to implement it.
-4. Explain code line by line when introducing something new.
-5. Give me small practical tasks.
-6. Let me write the code myself.
-7. Review my implementation before moving forward.
-8. Correct mistakes and explain why they are mistakes.
-9. Ask questions to verify my understanding.
-10. Do not jump to advanced concepts before establishing the fundamentals.
+**Intelligent Categorization**
 
-I already understand JavaScript modules, Promises, async/await, and common array methods such as `map`, `filter`, and `reduce`.
+Automatically suggest categories based on transaction descriptions.
 
-I have experience working with Java as well, but the current implementation should remain Node.js + Express + TypeScript.
+**Financial Insights**
 
-**Current exact stopping point:**
+Answer questions such as:
 
-The Express server is running successfully on port 5000, and the GET `/` endpoint works.
+- How much did I spend on food this month?
+- Which category consumes most of my budget?
+- How much did I save compared to last month?
+- What are my biggest spending patterns?
 
-We have just learned the fundamentals of Express middleware. The next task is to implement and test request-logging middleware in `server/src/index.ts`.
+**AI Financial Assistant**
 
-Please resume from this exact point. Do not restart the project setup or repeat concepts already covered.
+Build an assistant that understands a user's financial history and provides useful, context-aware spending insights.
 
-The goal is to build SpendWise AI together while helping me become a confident full-stack MERN + AI developer.
+---
+
+## 🎯 Development Philosophy
+
+SpendWise AI is being built as a learning-driven engineering project.
+
+The development approach focuses on:
+
+- Understanding concepts before implementing them.
+- Writing clean, maintainable TypeScript.
+- Following separation of concerns.
+- Building features incrementally.
+- Testing APIs and database operations.
+- Applying real-world backend architecture.
+- Introducing AI only after establishing reliable core application functionality.
+
+The goal is not just to build an expense tracker, but to understand how to design and develop a production-oriented full-stack AI application.
+
+---
+
+## 📌 Project Status
+
+**Active Development**
+
+SpendWise AI is currently in its backend development stage. The initial frontend expense tracker is functional, and the backend supports expense creation and retrieval using MongoDB.
+
+AI capabilities, authentication, budgeting, analytics, and deployment are part of the upcoming development roadmap.
+
+---
+
+## 👨‍💻 Author
+
+**Akhil Thomas**
+
+Full-Stack Developer | MERN Stack | TypeScript | AI Engineering
+
+GitHub: [akhilthomas-git](https://github.com/akhilthomas-git)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and follow its development journey.# 💰 SpendWise AI
+
+### Your Personal Finance Assistant, Powered by AI
+
+**SpendWise AI** is an intelligent personal finance management application built with the MERN stack and TypeScript. It aims to go beyond traditional expense tracking by combining financial management with AI-powered insights and natural-language interactions.
+
+Track your expenses, understand your spending habits, manage budgets, and eventually interact with your finances using natural language.
+
+---
+
+## ✨ Project Vision
+
+Managing money shouldn't be complicated.
+
+SpendWise AI aims to provide a smarter way to manage personal finances through an intuitive interface and an intelligent AI assistant.
+
+The long-term vision is to build an application that can:
+
+- Track daily expenses and income.
+- Automatically categorize transactions.
+- Monitor budgets and spending limits.
+- Analyze financial habits and spending patterns.
+- Understand natural-language expense instructions.
+- Generate personalized financial insights.
+- Extract transaction details from receipts.
+- Help users make better financial decisions.
+
+## 🚀 Features
+
+### Currently Implemented
+
+- [x] React + TypeScript frontend setup.
+- [x] Expense creation, editing, and deletion on the frontend.
+- [x] Controlled form inputs and validation.
+- [x] Expense total calculation.
+- [x] Express + TypeScript backend.
+- [x] Modular backend architecture.
+- [x] MongoDB database integration using Mongoose.
+- [x] Expense schema and model.
+- [x] Create expense API.
+- [x] Retrieve all expenses API.
+- [x] Request validation middleware.
+- [x] Centralized error-handling middleware.
+- [x] Mongoose validation and CastError handling.
+- [x] MongoDB duplicate-key error handling.
+
+### Planned Features
+
+- [ ] Update and delete expense APIs.
+- [ ] Connect React frontend to backend APIs.
+- [ ] User authentication and authorization.
+- [ ] Income management.
+- [ ] Budget management.
+- [ ] Monthly and yearly financial reports.
+- [ ] Interactive spending analytics.
+- [ ] AI-powered expense categorization.
+- [ ] Natural-language expense entry.
+- [ ] Receipt scanning and data extraction.
+- [ ] AI-powered financial insights.
+- [ ] Spending forecasts.
+
+---
+
+## 🛠️ Technology Stack
+
+| Layer | Technologies |
+|---|---|
+| Frontend | React, TypeScript, Vite |
+| Backend | Node.js, Express.js, TypeScript |
+| Database | MongoDB |
+| ODM | Mongoose |
+| Development | npm, tsx |
+| AI (Planned) | LLMs, Function Calling, AI Agents |
+| Version Control | Git, GitHub |
+
+---
+
+## 📁 Project Structure
+
+The application follows a modular architecture to maintain separation of concerns and make future development easier.
+
+```text
+spendwise-ai/
+│
+├── client/                       # React frontend
+│   ├── src/
+│   └── ...
+│
+├── server/                       # Node.js backend
+│   ├── src/
+│   │   ├── config/               # Database configuration
+│   │   ├── controllers/          # Request handlers
+│   │   ├── middleware/           # Custom Express middleware
+│   │   ├── models/               # Mongoose models
+│   │   ├── routes/               # API routes
+│   │   ├── services/             # Business logic
+│   │   ├── types/                # TypeScript interfaces
+│   │   └── index.ts              # Application entry point
+│   │
+│   ├── package.json
+│   ├── package-lock.json
+│   └── tsconfig.json
+│
+├── docs/                         # Project documentation
+│
+├── .gitignore
+└── README.md
+```
+
+---
+
+## ⚙️ Getting Started
+
+Follow these instructions to run the project locally.
+
+### Prerequisites
+
+Make sure you have the following installed:
+
+- Node.js
+- npm
+- Git
+- MongoDB (local installation or Docker)
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/akhilthomas-git/spendwise-ai.git
+
+cd spendwise-ai
+```
+
+### 2. Set up the backend
+
+Navigate to the server directory:
+
+```bash
+cd server
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+### 3. Configure MongoDB
+
+Make sure your MongoDB instance is running.
+
+The current local development configuration uses:
+
+```text
+mongodb://127.0.0.1:27017/spendwise
+```
+
+Update the connection configuration if your MongoDB instance uses a different connection string.
+
+### 4. Start the backend
+
+```bash
+npm run dev
+```
+
+The backend will run at:
+
+```text
+http://localhost:5000
+```
+
+### 5. Start the frontend
+
+Open another terminal:
+
+```bash
+cd client
+npm install
+npm run dev
+```
+
+Vite will display the local frontend URL in your terminal.
+
+---
+
+## 🔌 API Documentation
+
+**Base URL**
+
+```text
+http://localhost:5000/api/v1
+```
+
+### Expense APIs
+
+| Method | Endpoint | Description | Status |
+|---|---|---|---|
+| GET | `/expenses` | Retrieve all expenses | Implemented |
+| POST | `/expenses` | Create an expense | Implemented |
+| PUT | `/expenses/:id` | Update an expense | Planned |
+| DELETE | `/expenses/:id` | Delete an expense | Planned |
+
+### Create Expense
+
+**POST** `/api/v1/expenses`
+
+Request body:
+
+```json
+{
+  "title": "Lunch",
+  "amount": 250,
+  "category": "Food",
+  "date": "2026-12-14"
+}
+```
+
+Successful response:
+
+```json
+{
+  "success": true,
+  "message": "Expense added successfully",
+  "data": {
+    "id": "your-expense-id",
+    "title": "Lunch",
+    "amount": 250,
+    "category": "Food",
+    "date": "2026-12-14",
+    "createdAt": "2026-12-14T08:23:42.370Z",
+    "updatedAt": "2026-12-14T08:23:42.370Z"
+  }
+}
+```
+
+### Retrieve Expenses
+
+**GET** `/api/v1/expenses`
+
+Returns all saved expenses from MongoDB.
+
+---
+
+## 🏗️ Backend Architecture
+
+The backend follows a layered architecture to separate responsibilities.
+
+```text
+                 Client
+                   |
+                   v
+                 Routes
+                   |
+                   v
+              Middleware
+                   |
+                   v
+               Controller
+                   |
+                   v
+                Service
+                   |
+                   v
+                 Model
+                   |
+                   v
+                MongoDB
+```
+
+### Responsibilities
+
+| Layer | Responsibility |
+|---|---|
+| Routes | Define API endpoints |
+| Middleware | Request validation, logging, error handling |
+| Controllers | Handle HTTP requests and responses |
+| Services | Contain application business logic |
+| Models | Define database schemas |
+| Types | Maintain TypeScript interfaces |
+| Config | Manage database and application configuration |
+
+### Error Handling
+
+A centralized Express error handler handles:
+
+- Mongoose validation errors.
+- Mongoose CastErrors.
+- MongoDB duplicate-key errors.
+- Unexpected application errors.
+
+The goal is to maintain consistent API error responses without exposing internal database details.
+
+---
+
+## 🗺️ Development Roadmap
+
+The project is being developed incrementally, with each feature implemented and tested before moving to the next stage.
+
+| Phase | Description | Status |
+|---|---|---|
+| 1 | Frontend foundations | Completed |
+| 2 | Express and TypeScript fundamentals | Completed |
+| 3 | MongoDB and Mongoose integration | Completed |
+| 4 | Expense CRUD APIs | In Progress |
+| 5 | Frontend and backend integration | Upcoming |
+| 6 | Authentication and authorization | Upcoming |
+| 7 | Income and budget management | Upcoming |
+| 8 | Analytics and financial reports | Upcoming |
+| 9 | AI integration | Upcoming |
+| 10 | Testing, optimization and deployment | Upcoming |
+
+---
+
+## 🤖 AI Integration — Future Direction
+
+AI is a central part of the long-term vision for SpendWise AI.
+
+Planned capabilities include:
+
+**Natural-Language Expense Entry**
+
+Users should eventually be able to say:
+
+> "I spent 350 rupees on dinner yesterday."
+
+The AI should understand the instruction, extract the transaction details, and invoke the appropriate expense-creation functionality after validating the information.
+
+**Intelligent Categorization**
+
+Automatically suggest categories based on transaction descriptions.
+
+**Financial Insights**
+
+Answer questions such as:
+
+- How much did I spend on food this month?
+- Which category consumes most of my budget?
+- How much did I save compared to last month?
+- What are my biggest spending patterns?
+
+**AI Financial Assistant**
+
+Build an assistant that understands a user's financial history and provides useful, context-aware spending insights.
+
+---
+
+## 🎯 Development Philosophy
+
+SpendWise AI is being built as a learning-driven engineering project.
+
+The development approach focuses on:
+
+- Understanding concepts before implementing them.
+- Writing clean, maintainable TypeScript.
+- Following separation of concerns.
+- Building features incrementally.
+- Testing APIs and database operations.
+- Applying real-world backend architecture.
+- Introducing AI only after establishing reliable core application functionality.
+
+The goal is not just to build an expense tracker, but to understand how to design and develop a production-oriented full-stack AI application.
+
+---
+
+## 📌 Project Status
+
+**Active Development**
+
+SpendWise AI is currently in its backend development stage. The initial frontend expense tracker is functional, and the backend supports expense creation and retrieval using MongoDB.
+
+AI capabilities, authentication, budgeting, analytics, and deployment are part of the upcoming development roadmap.
+
+---
+
+## 👨‍💻 Author
+
+**Akhil Thomas**
+
+Full-Stack Developer | MERN Stack | TypeScript | AI Engineering
+
+GitHub: [akhilthomas-git](https://github.com/akhilthomas-git)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and follow its development journey.
