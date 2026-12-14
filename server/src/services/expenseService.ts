@@ -34,3 +34,51 @@ export const getExpensesData = async (): Promise<Expense[]> => {
 
   return expenses;
 };
+
+export const updateExpenseData = async (
+  id: string,
+  input: CreateExpenseInput,
+): Promise<Expense | null> => {
+  const updatedExpense = await ExpenseModel.findByIdAndUpdate(id, input, {
+    runValidators: true,
+    new: true,
+  });
+
+  if (!updatedExpense) {
+    return null;
+  }
+
+const expense: Expense = {
+  id: updatedExpense._id.toString(),
+  title: updatedExpense.title,
+  amount: updatedExpense.amount,
+  category: updatedExpense.category,
+  date: updatedExpense.date.toISOString().slice(0, 10),
+  createdAt: updatedExpense.createdAt.toISOString(),
+  updatedAt: updatedExpense.updatedAt.toISOString(),
+};
+
+return expense;
+};
+
+
+export const deleteExpenseService = async (id: string): Promise<Expense | null> => {
+  const deletedExpense = await ExpenseModel.findByIdAndDelete(id);
+
+  
+  if (!deletedExpense) {
+    return null;
+  }
+
+  const expense: Expense = {
+  id: deletedExpense._id.toString(),
+  title: deletedExpense.title,
+  amount: deletedExpense.amount,
+  category: deletedExpense.category,
+  date: deletedExpense.date.toISOString().slice(0, 10),
+  createdAt: deletedExpense.createdAt.toISOString(),
+  updatedAt: deletedExpense.updatedAt.toISOString(),
+};
+
+return expense;
+}

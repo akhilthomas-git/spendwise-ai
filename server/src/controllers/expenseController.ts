@@ -1,5 +1,5 @@
 import type { RequestHandler } from "express";
-import { createExpense, getExpensesData } from "../services/expenseService.js";
+import { createExpense, deleteExpenseService, getExpensesData, updateExpenseData } from "../services/expenseService.js";
 
 
 
@@ -22,3 +22,56 @@ export const getExpenses: RequestHandler = async (req, res) => {
     data
   });
 };
+
+export const updateExpense: RequestHandler = async (req, res) => {
+  const expenseId = req.params.id;
+
+  if (!expenseId) {
+    return res.status(400).json({
+      success: false,
+      message: "Expense ID is required",
+    });
+  }
+
+  const data = await updateExpenseData(expenseId.toString(), req.body);
+
+  if (!data) {
+    return res.status(404).json({
+      success: false,
+      message: "Expense not found",
+    });
+  }
+
+  return res.status(200).json({
+    success: true,
+    message: "Expense updated successfully",
+    data,
+  });
+};
+
+
+export const deleteExpenseController : RequestHandler = async (req, res) =>  {
+  const expenseId = req.params.id;
+
+  if (!expenseId) {
+    return res.status(400).json({
+      success: false,
+      message: "Expense ID is required",
+    });
+  }
+
+  const data = await deleteExpenseService(expenseId.toString());
+
+  if (!data) {
+    return res.status(404).json({
+      success: false,
+      message: "Expense not found",
+    });
+  }
+
+  return res.status(200).json({
+    success: true,
+    message: "Expense deleted successfully",
+    data,
+  });
+}

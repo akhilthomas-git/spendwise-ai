@@ -10,6 +10,11 @@ app.use(requestLogger);
 app.use(express.json());
 
 app.use("/api/v1/expenses", expenseRoutes);
+
+app.get("/test-error", async (req, res) => {
+  throw new Error("Testing centralized error handling");
+});
+
 app.use(errorHandler);
 
 const PORT = 5000;
