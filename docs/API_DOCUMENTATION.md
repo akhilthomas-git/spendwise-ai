@@ -27,6 +27,12 @@ All API request and response bodies use JSON.
 |---|---|
 | Local Development | `http://localhost:5000/api/v1` |
 
+## Browser Access and CORS
+
+During local development, the Express server allows browser requests from `http://localhost:5173`, the default Vite development origin. This is configured in `server/src/index.ts`. If Vite starts on a different port, update the allowed origin to match the URL shown by Vite.
+
+CORS controls which browser origins may read responses from this API. It does not authenticate a user or restrict direct requests from other clients.
+
 ## Common Response Structure
 
 All successful API responses follow this structure:
